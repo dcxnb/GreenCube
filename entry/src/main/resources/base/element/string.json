@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "智能温室规则编排与仿真系统主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "绿立方智能温室应用入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "绿立方"
+    }
+  ]
+}

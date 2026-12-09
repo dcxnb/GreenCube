@@ -1,0 +1,23 @@
+# HarmonyOS / DevEco Studio
+.idea/
+.vscode/
+node_modules/
+oh_modules/
+build/
+.entry/
+.cxx/
+local.properties
+*.hap
+*.app
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编译缓存与本地构建产物
+.hvigor/
+.cxx/
+oh_modules/
+node_modules/
+build/

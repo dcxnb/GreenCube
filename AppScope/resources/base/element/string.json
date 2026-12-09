@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "绿立方智能温室"
+    },
+    {
+      "name": "app_desc",
+      "value": "智能温室环境监测与规则联动仿真系统"
+    }
+  ]
+}

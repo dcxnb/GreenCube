@@ -83,9 +83,11 @@
 
 ## 七、实际运行录屏
 
-实际运行录屏已保存于 [`screenshots/demo.mp4`](screenshots/demo.mp4)，演示流程：应用启动 → 概览页环境数据 → 注入 Mock 场景 → 规则触发与设备联动 → 执行日志查看 → 模块自检测试 → 关闭重启验证数据持久化。
+演示流程：应用启动 → 概览页环境数据 → 注入 Mock 场景 → 规则触发与设备联动 → 执行日志查看 → 模块自检测试 → 关闭重启验证数据持久化。下方视频可直接在页面内播放：
 
-[点击观看运行录屏](screenshots/demo.mp4)
+https://github.com/user-attachments/assets/acfc14ba-35ae-47c8-9847-ca382bb0f068
+
+> 视频由 GitHub 附件托管，可直接在页面内播放，无需下载。若需本地观看：[下载运行录屏](screenshots/demo.mp4)（5.2 MB，H.264 编码）。
 
 ## 八、仓库结构
 
